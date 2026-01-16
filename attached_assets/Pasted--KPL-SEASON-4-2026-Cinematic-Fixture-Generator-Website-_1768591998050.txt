@@ -1,0 +1,194 @@
+# 🎬 KPL SEASON 4 – 2026  
+## ⚽ Cinematic Fixture Generator Website – Development Prompt
+
+---
+
+## 🎯 OBJECTIVE
+
+Build an **interactive, cinematic football tournament fixture-generation website** for **KPL SEASON 4 – 2026**.
+
+The experience should feel like a **live tournament draw on a stadium screen**, not a normal web form.  
+A **football kick interaction** must replace traditional buttons.
+
+---
+
+## 🏟️ TOURNAMENT CONTEXT
+
+- Single group
+- 10 teams
+- Each team plays **3 matches**
+- Fixtures are auto-generated **after team slot assignment**
+- Teams are **not pre-assigned** to Team A, B, C, etc.
+
+---
+
+## 🧑‍🤝‍🧑 TEAMS (STATIC – DISPLAY ONLY)
+
+These teams must be visible on **one side of the screen** (cards or list):
+
+- BOCA JUNIORS  
+- TEAM BOSCO  
+- HAMOOD FC  
+- CITY FC KAVUNGAL  
+- REAL FC  
+- FC KOOTTAMANNA  
+- ROYAL FC  
+- TEAM ROSE FC  
+- TFC  
+- LUDO KING  
+
+> ⚠️ Do NOT assign these teams initially  
+> Assignment happens dynamically during interaction
+
+---
+
+## 🅰️ TEAM SLOT STRUCTURE (DYNAMIC)
+
+Create **10 empty slots** labeled:
+
+- Team A  
+- Team B  
+- Team C  
+- Team D  
+- Team E  
+- Team F  
+- Team G  
+- Team H  
+- Team I  
+- Team J  
+
+### Slot Behavior
+- Initially show: **“Awaiting Assignment”**
+- Styled as:
+  - Holographic cards
+  - Futuristic panels
+  - Stadium screen graphics
+- Filled **one-by-one** as interaction happens
+
+---
+
+## ⚽ FOOTBALL INTERACTION (CORE FEATURE)
+
+### Replace Button With Football
+- Place a **realistic football** at the bottom-center of the screen
+- No traditional buttons anywhere in the UI
+
+### Interaction Methods
+- Click to kick  
+- Drag + release to kick  
+
+### On Kick
+- Ball launches forward with:
+  - Motion blur
+  - Camera shake
+  - Kick sound effect
+  - Subtle crowd cheer
+- One **random unassigned team** is selected
+- That team is assigned to the **next available slot (A → J)**
+
+---
+
+## 🎥 ANIMATION & CINEMATIC EFFECTS
+
+- Night stadium background with floodlights
+- Particle bursts on ball impact
+- Light streaks when slot activates
+- Smooth easing and transitions
+- Slight slow-motion during kick moment
+- On-screen broadcast-style text:
+  - “TEAM SELECTED”
+  - “SLOT LOCKED”
+  - “DRAW IN PROGRESS”
+
+---
+
+## 🧠 ASSIGNMENT LOGIC
+
+- Each kick assigns **exactly one team**
+- Assigned teams are removed from the available list
+- Slots fill sequentially (A first, then B, etc.)
+- No duplicate assignments allowed
+- Provide **reset / replay draw** option
+
+---
+
+## 📋 FIXTURE GENERATION (AFTER ALL SLOTS FILLED)
+
+Once all 10 slots are filled, automatically generate fixtures using this **locked template**:
+
+
+
+A vs B
+B vs C
+C vs D
+D vs E
+E vs F
+F vs G
+G vs H
+H vs I
+I vs J
+J vs A
+A vs F
+B vs G
+C vs H
+D vs I
+E vs J
+
+
+
+
+### Fixture Display
+- Animated match cards
+- Broadcast-style graphics
+- Optional views:
+  - List view
+  - Matchday tiles
+
+---
+
+## 🎨 VISUAL STYLE GUIDE
+
+- Dark theme (stadium night)
+- Neon accents (gold / electric blue)
+- Depth, glow, parallax
+- No flat UI
+- Clean modern sports typography
+- Desktop-first, responsive for mobile
+
+---
+
+## 🧑‍💻 SUGGESTED TECH STACK
+
+- **Framework:** React / Next.js  
+- **Animations:** GSAP or Framer Motion  
+- **3D / Physics (optional):** Three.js + Cannon.js  
+- **Audio:** Web Audio API  
+- **Styling:** Tailwind CSS  
+
+---
+
+## 🎯 UX PRINCIPLES
+
+- No standard buttons
+- Everything feels **live & ceremonial**
+- Smooth performance on low-end devices
+- Clear visual feedback for every action
+- Feels like a **real tournament draw ceremony**
+
+---
+
+## 🏁 FINAL EXPERIENCE GOAL
+
+> The user should feel like they are **revealing a live football tournament fixture inside a stadium**, not clicking a website.
+
+---
+
+## 🔥 OPTIONAL ENHANCEMENTS
+
+- Live commentary text
+- Countdown before each kick
+- Team logo animations
+- Shareable fixture screen
+- Fullscreen “Reveal Mode”
+
+---
